@@ -1,0 +1,21 @@
+[project]
+name = "r2-prompt-loader"
+version = "1.0.0"
+description = "ComfyUI custom node for Cloudflare R2 (S3-compatible) object storage - read/write text, browse/upload images with thumbnail gallery"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+dependencies = [
+    "boto3>=1.28.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+]
+classifiers = [
+    "Operating System :: OS Independent",
+]
+
+[project.urls]
+Repository = "https://github.com/lvqunx/r2-prompt-loader"
+
+[tool.comfy]
+PublisherId = "lvquan"
+DisplayName = "R2 Prompt Loader"
